@@ -1,5 +1,17 @@
 Here's a list of problems that comprehensively cover Python programming aspects:
 
+## Setup
+
+Create and activate a virtual environment (run Python's built-in module venv, and activate it so it is used instead of global), then install the third-party dependencies (run .venv specific Python interpreter to run pip and install packages in it):
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
+
+The dependencies are used by the web scraper and API/download client examples.
+
 1. File-Based Contact Management System
 
 Classes/OOP, file I/O, JSON/CSV parsing, CRUD operations, error handling, string manipulation
